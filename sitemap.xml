@@ -1,2 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://jiahongz.github.io/</loc></url><url><loc>https://jiahongz.github.io/research-papers.html</loc></url><url><loc>https://jiahongz.github.io/papers/burst-spiking-neural-networks.html</loc></url><url><loc>https://jiahongz.github.io/papers/retina-mpsn.html</loc></url><url><loc>https://jiahongz.github.io/papers/ticnn.html</loc></url><url><loc>https://jiahongz.github.io/papers/fastgaze.html</loc></url><url><loc>https://jiahongz.github.io/papers/lanav.html</loc></url><url><loc>https://jiahongz.github.io/papers/spikingnav.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://jiahongz.github.io/</loc></url>
+  <url><loc>https://jiahongz.github.io/research-papers.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/burst-spiking-neural-networks.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/retina-mpsn.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/ticnn.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/fastgaze.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/lanav.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/spikingnav.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/drnet.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/nhnet.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/mhcnn.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/nsllm.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/spikevoice.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/cdn.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/bifrnet.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/mmdend.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/mlsom.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/spikemllm.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/retrospective-memory.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/swrd.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/mrsnet.html</loc></url>
+  <url><loc>https://jiahongz.github.io/papers/memory-policy.html</loc></url>
+</urlset>
